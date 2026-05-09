@@ -30,8 +30,8 @@
       }
     )
     // {
-      nixosModules.securo-backend = import ./modules/backend.nix self;
-      nixosModules.securo-frontend = import ./modules/frontend.nix self;
-      nixosModules.securo = import ./modules/securo.nix self;
+      nixosModules.backend = import ./modules/backend.nix self;
+      nixosModules.frontend = import ./modules/frontend.nix self;
+      nixosModules.default = import ./modules/securo.nix self;
     };
 }
