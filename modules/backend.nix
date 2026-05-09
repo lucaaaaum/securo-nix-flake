@@ -43,6 +43,7 @@ in
           };
         };
       };
+      default = { };
     };
 
     redis = mkOption {
@@ -55,6 +56,7 @@ in
           };
         };
       };
+      default = { };
     };
 
     openFirewall = mkOption {
