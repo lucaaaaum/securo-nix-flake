@@ -93,8 +93,6 @@ in
       };
     };
 
-    openFirewall = mkIf cfg.openFirewall {
-      networking.firewall.allowedTCPPorts = [ cfg.port ];
-    };
+    networking.firewall.allowedTCPPorts = mkIf cfg.openFirewall [ cfg.port ];
   };
 }

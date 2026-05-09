@@ -48,9 +48,7 @@ in
       };
     };
 
-    openFirewall = mkIf cfg.openFirewall {
-      services.securo.backend.openFirewall = true;
-      networking.firewall.allowedTCPPorts = [ cfg.port ];
-    };
+    services.securo.backend.openFirewall = mkIf cfg.openFirewall true;
+    networking.firewall.allowedTCPPorts = mkIf cfg.openFirewall [ cfg.port ];
   };
 }
