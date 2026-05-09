@@ -8,7 +8,7 @@ self:
 with lib;
 let
   cfg = config.services.securo.frontend;
-  frontend = pkgs.callPackage ../packages/frontend.nix { };
+  frontend = self.packages.${pkgs.system}.frontend;
   description = "Securo - self-hosted personal finance manager";
 in
 {
