@@ -45,7 +45,7 @@ in
       };
     };
 
-    redis = {
+    redis = mkOption {
       type = types.submodule {
         options = {
           url = mkOption {
