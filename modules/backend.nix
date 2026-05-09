@@ -33,7 +33,7 @@ in
       description = "Path to a file containing environment variables for the backend.";
     };
 
-    database = {
+    database = mkOption {
       type = types.submodule {
         options = {
           url = mkOption {
