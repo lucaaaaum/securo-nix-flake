@@ -43,7 +43,7 @@ in
       enable = true;
       virtualHosts.securo = {
         locations."/api/" = {
-          proxyPass = "http://127.0.0.1:${toString config.services.securo.backend.port}/";
+          proxyPass = "http://127.0.0.1:${toString config.services.securo.backend.port}/api/";
         };
       };
     };
