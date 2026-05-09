@@ -32,6 +32,6 @@
     // {
       nixosModules.backend = import ./modules/backend.nix self;
       nixosModules.frontend = import ./modules/frontend.nix self;
-      nixosModules.default = import ./modules/securo.nix self;
+      nixosModules.default = import ./modules/default.nix self;
     };
 }
