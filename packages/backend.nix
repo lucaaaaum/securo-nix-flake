@@ -61,7 +61,6 @@ let
       sqlalchemy
       alembic
       asyncpg
-      psycopg2
       pydantic
       pydantic-settings
       python-jose
