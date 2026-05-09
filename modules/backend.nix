@@ -55,12 +55,12 @@ in
           };
         };
       };
+    };
 
-      openFirewall = mkOption {
-        type = types.bool;
-        default = false;
-        description = "Whether to open the firewall for the backend port.";
-      };
+    openFirewall = mkOption {
+      type = types.bool;
+      default = false;
+      description = "Whether to open the firewall for the backend port.";
     };
   };
 
@@ -91,6 +91,10 @@ in
         Restart = "on-failure";
         RestartSec = "5s";
       };
+    };
+
+    openFirewall = mkIf cfg.openFirewall {
+      networking.firewall.allowedTCPPorts = [ cfg.port ];
     };
   };
 }
