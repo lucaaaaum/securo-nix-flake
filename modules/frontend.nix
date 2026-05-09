@@ -34,11 +34,7 @@ in
         ];
         locations."/" = {
           root = frontend;
-          tryFiles = [
-            "$uri"
-            "$uri/"
-            "/index.html"
-          ];
+          tryFiles = "$uri $uri/ /index.html";
         };
       };
     };
