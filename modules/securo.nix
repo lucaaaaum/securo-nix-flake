@@ -12,8 +12,8 @@ let
 in
 {
   imports = [
-    ./backend.nix
-    ./frontend.nix
+    (import ./backend.nix self)
+    (import ./frontend.nix self)
   ];
 
   options.services.securo = {
