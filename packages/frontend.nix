@@ -1,9 +1,9 @@
 { source, pkgs, ... }:
 pkgs.buildNpmPackage {
   pname = "securo-frontend";
-  version = "0.10.3";
+  version = "0.11.0";
   src = source;
   sourceRoot = "source/frontend";
-  npmDepsHash = "sha256-VbJI1WsEJB3xPZUAuERMM9IeEIdFzGpWox3OAWbPJ28=";
+  npmDepsHash = "sha256-RfsykB/pk7w55xYjZS+v9VrGJB9YfuEIjG9VzqFS0Ks=";
   installPhase = "cp -r dist $out";
 }
