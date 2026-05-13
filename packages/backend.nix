@@ -73,6 +73,7 @@ let
       redis
       pyotp
       yfinance
+      pgvector
       fastapi-users-pkg
       fastapi-users-db-sqlalchemy-pkg
     ]
