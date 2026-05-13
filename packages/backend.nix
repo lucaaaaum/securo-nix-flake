@@ -80,7 +80,7 @@ let
 in
 pkgs.stdenv.mkDerivation {
   pname = "securo-backend";
-  version = "0.10.3";
+  version = "0.11.0";
   src = source;
 
   nativeBuildInputs = [ pkgs.makeWrapper ];
