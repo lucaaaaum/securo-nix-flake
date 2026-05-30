@@ -20,8 +20,8 @@
         src = pkgs.fetchFromGitHub {
           owner = "securo-finance";
           repo = "securo";
-          rev = "v0.11.0";
-          hash = "sha256-/PXxNUHlkdH/lBcv9/XyxQ9oD7HpylNA9fzQmmUlEd4=";
+          rev = "v0.12.2";
+          hash = "sha256-z3uwrYmBPZcLue+GcbSQKKDTtYuhaS78TKSbaUs2aLo=";
         };
       in
       {
